@@ -75,7 +75,7 @@ function Pizza3() {
   return (
     <div className="pizza">
       <img 
-        src="\pizza\spinaci.jpg"
+        src="\pizza\margherita.jpg"
         alt="margherita pizza"
         style={{ 
           width: "200px", 
