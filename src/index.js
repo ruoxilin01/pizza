@@ -8,14 +8,16 @@ function App() { // App is the parent component and MyComponent is the child com
     return (
     <div className="container">
         <Header />
-        <Menu />  
-        <Pizza1 />
-        <Pizza2 />
-        <Pizza3 />
-        <Pizza4 />
-        <Pizza5 />
-        <Pizza6 />
-        <Footer />
+        <Menu /> 
+        <div className="pizza-grid">
+          <Pizza1 />
+          <Pizza2 />
+          <Pizza3 />
+          <Pizza4 />
+          <Pizza5 />
+          <Pizza6 />
+        </div> 
+      <Footer />
     </div>
     );
 }
@@ -25,128 +27,136 @@ function App() { // App is the parent component and MyComponent is the child com
 function Header() {
     return(
     <>
-      <h1>Ruoxi's Pizza Co.</h1>
+      <h1>RUOXI'S PIZZA CO.</h1>
     </>);
 }
 function Pizza1() {
   return (
-    <>
-    <h2 style ={{ color: "orange", fontsize: "48px", textTransform: "uppercase"}}>focaccia pizza</h2>
-    <p>marinara sauce, cheese, basil, onions, mushrooms, pepperoni</p>
-    <img 
-      src="\pizza\focaccia.jpg"
-      alt="focaccia pizza"
-      style={{ 
-        width: "300px", 
-        height: "auto",
-        borderRadius: "8px"
-      }}
-    />
-    </>
+    <div className="pizza">
+      <img 
+        src="\pizza\focaccia.jpg"
+        alt="focaccia pizza"
+        style={{ 
+          width: "200px", 
+          height: "auto",
+          borderRadius: "100px"
+        }}
+      />
+      <h2 style ={{ color: "orange", fontSize: "48px", textTransform: "uppercase"}}>focaccia pizza</h2>
+      
+      <p>marinara sauce, cheese, basil, onions, mushrooms, pepperoni</p>
+      <span>$10.99</span>
+    </div>
   );
 }
 
 function Pizza2() {
   return (
-    <>
-    <h2 style ={{ color: "orange", fontsize: "48px", textTransform: "uppercase"}}>funghi pizza</h2>
-    <p>tomato sauce, olive oil, gralic, parsely, parmesan, onions</p>
-    <img 
-      src="\pizza\funghi.jpg"
-      alt="funghi pizza"
-      style={{ 
-        width: "300px", 
-        height: "auto",
-        borderRadius: "8px"
-      }}
-    />
-    </>
+    <div className="pizza">
+      <img 
+        src="\pizza\funghi.jpg"
+        alt="funghi pizza"
+        style={{ 
+          width: "200px", 
+          height: "auto",
+          borderRadius: "100px"
+        }}
+      />
+      <h2 style ={{ color: "orange", fontSize: "48px", textTransform: "uppercase"}}>funghi pizza</h2>
+      
+      
+      <p>tomato sauce, olive oil, gralic, parsely, parmesan, onions</p>
+      <span>$12.99</span>
+      </div>
   );
 }
 
 function Pizza3() {
   return (
-    <>
-    <h2 style ={{ color: "orange", fontsize: "48px", textTransform: "uppercase"}}>margherita pizza</h2>
-    <p>tomato sauce, mozzarella, basil</p>
-    <img 
-      src="\pizza\spinaci.jpg"
-      alt="margherita pizza"
-      style={{ 
-        width: "300px", 
-        height: "auto",
-        borderRadius: "8px"
-      }}
-    />
-    </>
+    <div className="pizza">
+      <img 
+        src="\pizza\spinaci.jpg"
+        alt="margherita pizza"
+        style={{ 
+          width: "200px", 
+          height: "auto",
+          borderRadius: "100px"
+        }}
+      />
+      <h2 style ={{ color: "orange", fontSize: "48px", textTransform: "uppercase"}}>margherita pizza</h2>   
+      <p>tomato sauce, mozzarella, basil</p>
+      <span>$9.99</span>
+    </div>
   );
 }
 
 function Pizza4() {
   return (
-    <>
-    <h2 style ={{ color: "orange", fontsize: "48px", textTransform: "uppercase"}}>prosciutto pizza</h2>
-    <p>mozzarella</p>
-    <img 
-      src="\pizza\prosciutto.jpg"
-      alt="spinaci pizza"
-      style={{ 
-        width: "300px", 
-        height: "auto",
-        borderRadius: "8px"
-      }}
-    />
-    </>
+    <div className="pizza">
+      <img 
+        src="\pizza\prosciutto.jpg"
+        alt="spinaci pizza"
+        style={{ 
+          width: "200px", 
+          height: "auto",
+          borderRadius: "100px"
+        }}
+      />
+      <h2 style ={{ color: "orange", fontSize: "48px", textTransform: "uppercase"}}>prosciutto pizza</h2>      
+      <p>Mozzarella, prosciutto, arugula</p>
+      <span>$14.99</span>
+    </div>
   );
 }
+
 
 function Pizza5() {
   return (
-    <>
-    <h2 style ={{ color: "orange", fontsize: "48px", textTransform: "uppercase"}}>salamino pizza</h2>
-    <p>tomato sauce, mozzarella cheese, salami</p>
-    <img 
-      src="/pizza/salamino.jpg"
-      alt="salamino pizza"
-      style={{ 
-        width: "300px", 
-        height: "auto",
-        borderRadius: "8px"
-      }}
-    />
-    </>
+    <div className="pizza">
+      <img 
+        src="/pizza/salamino.jpg"
+        alt="salamino pizza"
+        style={{ 
+          width: "200px", 
+          height: "auto",
+          borderRadius: "100px"
+        }}
+      />
+      <h2 style ={{ color: "orange", fontSize: "48px", textTransform: "uppercase"}}>salamino pizza</h2>     
+      <p>tomato sauce, mozzarella cheese, salami</p>
+      <span>$11.99</span>
+    </div>
   );
 }
-
-
-
 
 
 function Pizza6() {
   return (
-    <>
-    <h2 style ={{ color: "orange", fontsize: "48px", textTransform: "uppercase"}}>spinaci pizza</h2>
-    <p>spinach, ricotta cheese, garlic, mozarella, olive oil</p>
-    <img 
-      src="\pizza\spinaci.jpg"
-      alt="spinaci pizza"
-      style={{ 
-        width: "300px", 
-        height: "auto",
-        borderRadius: "8px"
-      }}
-    />
-    </>
+    <div className="pizza">
+      <img 
+        src="\pizza\spinaci.jpg"
+        alt="spinaci pizza"
+        style={{ 
+          width: "200px", 
+          height: "auto",
+          borderRadius: "100px"
+        }}
+      />
+      <h2 style ={{ color: "orange", fontSize: "48px", textTransform: "uppercase"}}>spinaci pizza</h2>
+      <p>spinach, ricotta cheese, garlic, mozarella, olive oil</p>
+      <span>$13.99</span>
+    </div>
   );
 }
 
 
-
-
 function Menu() {
   return (
-    <h2>Our Menu</h2>
-  )
+    <div className="menu">  {}
+      <h2>Our Menu</h2>
+      <p>Authentic Italian cuisine. 6 creative dishes to choose from. All from our stone oven, all organic, all delicious.</p>
+    </div>
+  );
 }
 
 function Footer() {
